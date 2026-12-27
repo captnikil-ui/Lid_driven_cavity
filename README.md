@@ -10,6 +10,7 @@ Steady, laminar flow in a 1 m × 1 m square whose top wall slides at 1 m/s, comp
 
 ## Results
 x-velocity on the vertical centerline (errors at Ghia's 17 points, as a fraction of lid speed):
+[!velocity contour](contour.png)
 
 | Mesh | Minimum u (m/s) | Max error | Mean error |
 |---|---|---|---|
