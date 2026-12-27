@@ -27,4 +27,4 @@ The minimum velocity changes by less than 0.3% from 50 × 50 to 100 × 100.
 - `centerline_25.xy`, `centerline_50.xy`, `centerline_100.xy`: Fluent exports
 
 ## Reference
-Ghia, U., Ghia, K. N., & Shin, C. T. (1982). High-Re solutions for incompressible flow using the Navier-Stokes equations and a multigrid method. *Journal of Computational Physics*, 48(3), 387–411.
+Ghia, U., Ghia, K. N., & Shin, C. T. (1982). High-Re solutions for incompressible flow using the Navier-Stokes equations and a multigrid method. *Journal of Computational Physics*, 48(3), 387–411. Assistance from AI with concept, analysis and comparison
